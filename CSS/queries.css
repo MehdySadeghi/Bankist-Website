@@ -1,0 +1,430 @@
+@media (max-width: 75em) {
+  html {
+    font-size: 56.25%;
+  }
+
+  .section {
+    padding: 12rem 3rem;
+  }
+
+  .section__header {
+    font-size: 3.6rem;
+  }
+
+  .features {
+    margin: 0 8rem;
+    gap: 3rem;
+  }
+
+  .operations,
+  .slider {
+    max-width: 92rem;
+  }
+}
+
+@media (max-width: 59em) {
+  html {
+    font-size: 52.65%;
+  }
+
+  .nav {
+    padding: 2.4rem 6rem;
+  }
+
+  .header__title {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 2.4rem;
+    padding: 5rem 3rem 18rem;
+  }
+
+  .header__img {
+    width: 100%;
+    transform: translateY(0);
+    justify-self: end;
+  }
+
+  .features {
+    margin: 0 6rem;
+  }
+
+  .testimonial {
+    width: 75%;
+  }
+
+  .footer__nav {
+    flex-wrap: wrap;
+    gap: 2rem 3rem;
+  }
+}
+
+@media (max-width: 48em) {
+  html {
+    font-size: 50%;
+  }
+
+  .nav {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  .btn-mobile-nav {
+    display: block;
+    z-index: 1001;
+  }
+
+  .features {
+    margin: 0 6rem;
+  }
+
+  .btn-mobile-nav {
+    display: block;
+  }
+
+  .nav ul {
+    background-color: rgba(255, 255, 255, 0.97);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transform: translateX(100%);
+
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+
+    transition:
+      transform 0.5s ease-in,
+      opacity 0.3s;
+  }
+
+  .nav-open .nav ul {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  .nav-open .icon-mobile-nav[name='close-outline'] {
+    display: block;
+  }
+
+  .nav-open .icon-mobile-nav[name='menu-outline'] {
+    display: none;
+  }
+
+  .nav__links {
+    flex-direction: column;
+    gap: 4.8rem;
+    margin-top: 2.4rem;
+  }
+
+  .nav__link:link,
+  .nav__link:visited {
+    font-size: 1.8rem;
+  }
+
+  .features__feature {
+    width: 100%;
+  }
+
+  .operations__tab-container {
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .operations__tab {
+    margin-right: 0;
+  }
+
+  .slider {
+    height: 46rem;
+  }
+
+  .slide {
+    height: 46rem;
+  }
+}
+
+@media (max-width: 37.5em) {
+  .section {
+    padding: 10rem 2rem;
+  }
+
+  .header__title {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 1.8rem;
+    padding-bottom: 30rem;
+  }
+
+  .header__title h1 {
+    grid-row: 1;
+    grid-column: span 2;
+  }
+
+  .header__title h4 {
+    grid-row: 2;
+    grid-column: span 2;
+  }
+
+  .header__title button {
+    grid-row: 3;
+    grid-column: 1;
+  }
+
+  .header__title img {
+    grid-row: 3;
+    grid-column: 2;
+    /* width: 50%; */
+    display: inline-block;
+    margin-top: 6rem;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .features__img:nth-child(4) {
+    grid-row: 3;
+  }
+
+  .features__feature {
+    margin-bottom: 8rem;
+  }
+
+  .features__feature:last-child {
+    margin-bottom: 0;
+  }
+
+  .features__icon {
+    background: none;
+    margin-bottom: 1rem;
+    height: 5rem;
+    width: 5rem;
+  }
+
+  .features__feature-flex {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    margin-left: -1rem;
+  }
+
+  .operations__tab-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.2rem;
+  }
+
+  .operations__tab {
+    width: 100%;
+    transform: none;
+    border-radius: 1.2rem;
+    padding: 1.4rem 2rem;
+  }
+
+  .operations__tab--active {
+    transform: none;
+  }
+
+  .operations__content {
+    padding: 2rem 2rem 4rem;
+  }
+
+  .operations__content--active {
+    display: block;
+  }
+
+  .operations__icon {
+    display: none;
+  }
+
+  .operations__header {
+    text-align: center;
+    font-size: 2rem;
+  }
+
+  .testimonial__header {
+    font-size: 2rem;
+  }
+
+  .testimonial__text {
+    font-size: 1.6rem;
+  }
+
+  .footer__nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.6rem;
+    justify-items: center;
+  }
+
+  .footer__item {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 27em) {
+  html {
+    font-size: 46.875%;
+  }
+
+  .header__title {
+    grid-template-columns: 1fr;
+    row-gap: 1.8rem;
+    padding: 4rem 2rem 16rem;
+    align-content: center;
+  }
+
+  .btn--text {
+    display: none;
+  }
+
+  .header__img {
+    width: 100%;
+    grid-column: auto;
+    grid-row: auto;
+    justify-self: center;
+    margin-top: 1.5rem;
+    transform: none;
+  }
+
+  .nav__logo {
+    height: 4rem;
+  }
+
+  .btn-mobile-nav {
+    transform: translateY(0.2rem);
+  }
+
+  .header__title {
+    padding: 3.2rem 1.6rem 14rem;
+  }
+
+  h1 {
+    font-size: 3.4rem;
+  }
+
+  h4 {
+    font-size: 1.8rem;
+  }
+
+  .section__header {
+    font-size: 3rem;
+  }
+
+  .section__description {
+    font-size: 1.5rem;
+  }
+
+  .features {
+    margin: 0 1.6rem;
+  }
+
+  .features__header {
+    font-size: 1.8rem;
+  }
+
+  .features__feature p {
+    font-size: 1.4rem;
+  }
+
+  .operations__tab {
+    padding: 1.2rem 1.6rem;
+    font-size: 1.5rem;
+  }
+
+  .testimonial {
+    top: 0;
+  }
+
+  .testimonial::before {
+    display: none;
+  }
+
+  .testimonial__header {
+    color: var(--color-primary-darker);
+    margin-bottom: 0.5rem;
+    text-align: center;
+  }
+
+  .testimonial__location {
+    margin-bottom: 2.5rem;
+  }
+
+  .slider__btn {
+    top: 42%;
+    background: none;
+  }
+
+  .footer__nav {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__link {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 23.5em) {
+  html {
+    font-size: 43.75%;
+  }
+
+  .operations__header {
+    text-align: start;
+  }
+
+  .slider__btn {
+    width: 4.8rem;
+    height: 4.8rem;
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 20em) {
+  html {
+    font-size: 43.75%;
+  }
+
+  .nav {
+    padding: 0 1.8rem;
+  }
+
+  .header__title {
+    padding: 2.8rem 1.2rem 12rem;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  h4 {
+    font-size: 1.7rem;
+  }
+
+  .btn--text {
+    font-size: 1.5rem;
+  }
+
+  .features {
+    margin: 0 1.2rem;
+  }
+
+  .operations__tab {
+    font-size: 1.4rem;
+  }
+
+  .footer__nav {
+    gap: 1.2rem;
+  }
+}
