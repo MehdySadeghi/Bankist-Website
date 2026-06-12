@@ -12,16 +12,14 @@ Inspired by modern fintech products, Bankist Website demonstrates advanced DOM m
 
 ## 📸 Preview
 
-### Hero Section
+### Header Section
 
 ```md
-![Bankist Hero](./screenshots/hero.png)
+![Bankist header desktop version](./screenshots/header-desktop.png)
 ```
 
-### Features & Operations
-
 ```md
-![Bankist Features](./screenshots/features.png)
+![Bankist header mobile version](./screenshots/header-mobile.png)
 ```
 
 ---
